@@ -51,7 +51,7 @@ def revisar(x,f):
     for k in('numero','fecha','esencial','piezas','estudiar'):assert k in x,f'{f}: falta "{k}"'
     for p in x['piezas']:
         assert p['seccion'] in SEC,f'{f}: sección desconocida {p["seccion"]}'
-        assert p['enlace'].startswith('https://'),f'{f}: enlace no válido en "{p["titulo"]}"'
+        assert re.match(r'https?://',p['enlace']),f'{f}: enlace no válido en "{p["titulo"]}"'
         n=[a for a,_ in p['parrafos']]
         for g,_,q in GR:assert any(re.match(q,a) for a in n),f'{f}: falta {g} en "{p["titulo"]}"'
         assert any(a.startswith('Lo que') for a in n),f'{f}: la capa oculta de "{p["titulo"]}" solo trae el alcance'
@@ -86,7 +86,7 @@ def estudiar(x):return f'<div class="study"><h2>Para estudiar</h2><p>{x["estudia
 orden=lambda x:[p for s in SEC for p in x['piezas'] if p['seccion']==s]
 D='Newsletter gratuito de derecho, inteligencia artificial y datos personales, desde Chile. Abrimos la red neuronal de la IA desde el derecho.'
 L=E[0]
-ult=f'<div class="k">Última edición · N° {L["numero"]} · {fecha(L["fecha"])}</div><h2>Lo esencial</h2><p>{L["esencial"].split(". ")[0].rstrip(".")}.</p><ol>'+''.join(f'<li>{e(p["titulo"])}</li>' for p in orden(L))+f'</ol><a class="btn" href="{u(L)}">Leer la edición N° {L["numero"]}</a>'
+ult=f'<div class="k">Última edición · N° {L["numero"]} · {fecha(L["fecha"])}</div><h2>Lo esencial</h2><p>{re.split(r'\.\s+(?=[A-ZÁÉÍÓÚÑ¿“«])',L["esencial"])[0].rstrip(".")}.</p><ol>'+''.join(f'<li>{e(p["titulo"])}</li>' for p in orden(L))+f'</ol><a class="btn" href="{u(L)}">Leer la edición N° {L["numero"]}</a>'
 car=''.join(f'<div class="card"><div class="k">N° {x["numero"]} · {fecha(x["fecha"])}</div><span><span class="tag">{SEC[p["seccion"]]}</span></span><h3><a href="{u(x)}">{e(p["titulo"])}</a></h3><p>{e(p["ficha"])}</p></div>' for x,p in [(x,p) for x in E for p in orden(x)][:6])
 pagina('/','Capa Oculta · Derecho, IA y datos personales',D,T('inicio.html').replace('{{red}}',T('red.svg')).replace('{{ultima}}',ult).replace('{{piezas}}',car),'ini')
 filas=''.join(f'<div class="row"><div><div class="n">N° {x["numero"]}</div><div class="d">{fecha(x["fecha"])}</div></div><div>'+''.join(f'<div class="it" data-s="{p["seccion"]}" style="margin-bottom:12px"><h3><a href="{u(x)}">{e(p["titulo"])}</a></h3><p><span class="tag">{SEC[p["seccion"]]}</span>{e(p["ficha"])}</p></div>' for p in orden(x))+'</div></div>' for x in E)
