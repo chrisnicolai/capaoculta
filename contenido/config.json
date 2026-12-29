@@ -1,6 +1,6 @@
 {
- "dominio": "capaoculta.cl",
- "contacto": "contacto@capaoculta.cl",
- "formulario_suscripcion": "",
- "formulario_baja": ""
+  "dominio": "capaoculta.cl",
+  "contacto": "contacto@capaoculta.cl",
+  "formulario_suscripcion": "https://docs.google.com/forms/d/e/1FAIpQLSc7w_h-GIQCTlFkr1YJWmbDC_Ta_SDjfIeDUan1taqn_n35lw/viewform",
+  "formulario_baja": "https://docs.google.com/forms/d/e/1FAIpQLScOqrGwHwo4izUeFRPjt7OTTH_MCYBlQYldzsjdkim9GVNILQ/viewform"
 }
