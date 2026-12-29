@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://capaoculta.cl/sitemap.xml

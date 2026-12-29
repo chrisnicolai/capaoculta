@@ -1,0 +1,102 @@
+{
+ "numero": 2,
+ "fecha": "2026-12-25",
+ "esencial": "El Senado aprobó en general el proyecto de ley de IA, sin votos en contra, y abrió plazo de indicaciones hasta el 8 de enero: lo que se discutirá en particular es la indicación sustitutiva del Gobierno. El Supervisor Europeo de Protección de Datos cerró su primer espacio controlado de pruebas de IA, con una herramienta de selección de personal de la Comisión Europea, y deja lecciones directas para cualquier servicio público que quiera usar IA en concursos. Y un preprint propone mirar menos las reglas sobre riesgos y más los términos de uso con que los países contratan la IA.",
+ "piezas": [
+  {
+   "seccion": "ia",
+   "titulo": "Chile: el Senado aprueba en general la ley de IA; las indicaciones vencen el 8 de enero",
+   "enlace": "https://www.latercera.com/nacional/noticia/senado-da-luz-verde-a-proyecto-de-inteligencia-artificial-tras-cambios-sustanciales-del-gobierno-al-texto-aprobado-por-la-camara/",
+   "ficha": "La Tercera, Rodrigo Gómez S. · 22 de diciembre de 2026 · Noticia legislativa · Seguimiento de las ediciones anteriores",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "La Sala del Senado aprobó en general el martes 22 de diciembre el proyecto que regula los sistemas de IA (Boletines 15.869-19 y 16.821-19, refundidos), por 34 votos a favor, ninguno en contra y cuatro abstenciones, principalmente del Partido Comunista y del Frente Amplio. Fijó plazo de indicaciones hasta el 8 de enero, y el proyecto vuelve a la Comisión de Desafíos del Futuro, que trabajará sobre la indicación sustitutiva del Ejecutivo del 4 de diciembre: sin niveles de riesgo, sin catálogo de usos prohibidos y con la fiscalización y las sanciones entregadas a cada regulador sectorial. En el debate, el senador Diego Ibáñez, que se abstuvo, calificó el texto como un giro desregulatorio; Yasna Provoste insistió en que la responsabilidad debe ser siempre humana, y Matías Walker pidió armonizarlo con la ley de protección de datos personales."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "Aprobar en general es aprobar la idea de legislar, no el texto. Hasta el 8 de enero cualquier senador o el Ejecutivo pueden proponer cambios, por ejemplo los mínimos que sugirió CLAPES UC (edición N° 1): una autoridad para los daños que ningún regulador cubre, salvaguardas en las decisiones del Estado y una cláusula sobre derecho de autor. Este último punto sigue abierto: según Infobae, la ministra de Ciencia reconoció que el art. 5 de la indicación no autoriza expresamente entrenar modelos con obras protegidas, y la Ley N° 17.336 no tiene una excepción de minería de textos y datos. La indicación sí mantiene dos reglas relevantes: los proveedores no pueden usar los datos o contenidos de sus clientes para entrenar modelos sin autorización expresa, y los órganos del Estado pueden usar IA para apoyar actos administrativos, pero sus autoridades siguen respondiendo por lo que resuelvan."
+    ],
+    [
+     "Estado.",
+     "Según La Tercera e <a href=\"https://www.infobae.com/tecno/2026/12/23/chile-aprobo-en-el-senado-su-ley-de-ia-pero-sin-niveles-de-riesgo-usos-prohibidos-ni-multas-propias/\">Infobae</a>, el proyecto tiene urgencia de discusión inmediata. Tras el plazo de indicaciones vienen el segundo informe de la comisión y la votación en particular; si el Senado aprueba un texto distinto del de la Cámara, el proyecto vuelve a ella en tercer trámite."
+    ],
+    [
+     "Lo que no se ve.",
+     "Los 34 votos son por la idea de legislar y no comprometen a nadie con el diseño. Y la fiscalización “en cada regulador” tiene un techo que el titular no muestra: según el informe de CLAPES UC (edición N° 1), el art. 19 de la indicación exige que todo requisito adicional se funde en los riesgos de la actividad y admita medios equivalentes, y reserva a la ley la certificación obligatoria. El mismo informe advierte que los deberes que el art. 9 impone a los proveedores no tienen fiscalizador ni sanción identificados."
+    ],
+    [
+     "Alcance de la lectura.",
+     "La nota oficial del Senado no se pudo abrir (el sitio exigió una verificación); el resumen se basa en La Tercera, Infobae y la <a href=\"https://www.tvn.cl/exponencial/noticias/avanza-en-el-senado-proyecto-de-ley-de-ia\">nota de TVN</a>, que coinciden en la votación y en el plazo."
+    ]
+   ]
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
+   "enlace": "https://arxiv.org/abs/2612.29680",
+   "ficha": "Martin Hilbert · arXiv, 17 de diciembre de 2026 · Paper: preprint, sin revista ni revisión por pares indicadas; 24 páginas · En inglés",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "El autor parte de que unas pocas empresas, de dos países, venden la IA generativa por uso, y sostiene que los países en desarrollo deberían discutir menos los términos de intercambio y más los términos de uso: quién puede aprender de ese uso, quién puede cortar el servicio y quién recibe el pago. Si un país simplemente arrienda el servicio tal como se ofrece, las tres decisiones quedan en manos del proveedor, y el usuario paga sobre todo con datos y atención. Propone tres alternativas combinables: administrar la dependencia, negociar mejores condiciones con el peso del mercado o en forma conjunta, y desarrollar capacidad propia para sustituir importaciones."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "Desplaza la pregunta regulatoria desde los riesgos del sistema hacia las condiciones del contrato, que es donde el Estado y las empresas chilenas tienen margen real. La indicación del Gobierno ya contiene una regla de ese tipo, la prohibición de entrenar con datos de los clientes sin su autorización expresa, y el paper sirve para preguntarse qué otras cláusulas convendría exigir por ley o en las compras públicas: continuidad del servicio, portabilidad y destino de lo que el proveedor aprende con el uso."
+    ],
+    [
+     "Lo que no se ve.",
+     "Suena a “soberanía o nada”, pero el texto dice otra cosa. El autor reconoce que la mayoría de los casos que revisa termina volviendo a importar la IA como servicio, y que entrenar un modelo desde cero es opción solo para países grandes. Lo más útil es su lista de lo que cualquier país puede hacer solo y pronto: guardar copias probadas de modelos abiertos como respaldo, adaptarlas con datos locales, fijar y publicar en los contratos del Estado quién puede entrenar con sus datos, y medir cuánto usa y cuánto paga. Chile aparece como ejemplo de esa adaptación, con LatamGPT, construido sobre un modelo abierto de Meta."
+    ],
+    [
+     "Lo que falta.",
+     "Es un ensayo teórico apoyado en casos, no una medición, y el propio autor advierte que las reglas fallan donde no se hacen cumplir."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se revisaron el planteamiento, la propuesta central y la tabla de medidas; no el anexo estadístico completo. El PDF es de acceso abierto en arXiv."
+    ]
+   ]
+  },
+  {
+   "seccion": "dp",
+   "titulo": "EDPS AI Regulatory Sandbox Pilot Project: Exit Report. Regulatory learnings and preliminary recommendations",
+   "enlace": "https://www.edps.europa.eu/data-protection/our-work/publications/reports/2026-12-21-edps-ai-regulatory-sandbox-pilot-project-exit-report-regulatory-learnings-and-preliminary-recommendations",
+   "ficha": "Supervisor Europeo de Protección de Datos (EDPS) · informe del 21 de diciembre de 2026, anunciado el 22 · Informe de salida de un espacio controlado de pruebas · En inglés",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "Entre marzo y noviembre de 2026, el EDPS acompañó a la Comisión Europea en las pruebas de la Job Matching Application, un sistema de IA que ayuda a los reclutadores de la administración europea a identificar candidatos para entrevistas. Es un sistema de alto riesgo según el Reglamento de IA (anexo III, punto 4, letra a). El trabajo se concentró en la detección de sesgos, la gestión de riesgos, la supervisión humana, la evaluación de impacto en derechos fundamentales y algunos aspectos de protección de datos. Las conclusiones centrales son que la supervisión humana debe diseñarse desde el inicio y que las pruebas de sesgo deben empezar lo antes posible. Una dificultad concreta fue encontrar, al comienzo, una base de licitud para probar el sistema con currículos reales."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "Un servicio público chileno que quiera probar una herramienta de IA en sus concursos enfrentará la misma pregunta. El art. 20 de la Ley N° 19.628, en el texto que le dio la Ley N° 21.719, solo permite a los órganos públicos tratar datos para cumplir sus funciones legales y dentro de su competencia: habrá que justificar que entrenar o probar un modelo con postulaciones anteriores cabe en esa función. Además, si la herramienta decide o influye de manera determinante en quién pasa a entrevista, rige el art. 8 bis. El informe muestra que la intervención humana no se presume: se diseña, se documenta y se prueba."
+    ],
+    [
+     "Lo que no se ve.",
+     "El comunicado no cuenta lo más incómodo. Para el EDPS, no invitar a alguien a una entrevista a partir del puntaje es una decisión basada únicamente en tratamiento automatizado, que lo afecta de manera significativa. El consentimiento del postulante no sirve como base, por el desequilibrio de poder, y tampoco basta alegar que hay muchas postulaciones: hay que demostrar que no existe un medio menos intrusivo e igual de eficaz."
+    ],
+    [
+     "Lo que falta.",
+     "El informe explica cómo se probaron los sesgos, con pares de currículos sintéticos que solo cambian en señales como el nombre o el género, pero no se encontraron en él los resultados. No hubo pruebas con concursos reales, una de las dos puntuaciones del sistema quedó sin probar y la evaluación de impacto en derechos fundamentales no se terminó."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se revisó el informe completo. No es el espacio controlado de pruebas del art. 57 del Reglamento de IA, sino un piloto: no certifica el sistema, y sus conclusiones son preliminares."
+    ],
+    [
+     "PDF de acceso abierto:",
+     "<a href=\"https://www.edps.europa.eu/system/files/2026-12/26-12-21_edps_ai_regulatory_sandbox_pilot_project_exit_report_0.pdf\">informe de salida (edps.europa.eu)</a>"
+    ]
+   ]
+  }
+ ],
+ "estudiar": {
+  "lectura": "Leer completo el informe de salida del EDPS. Con poco tiempo, conviene empezar por las secciones sobre supervisión humana y sobre protección de datos.",
+  "preguntas": [
+   "Un servicio público quiere probar un sistema de IA con los currículos de sus últimos cinco concursos. ¿Basta el art. 20 de la Ley N° 19.628 reformada, o hace falta una norma legal específica o el consentimiento de los postulantes? ¿Cambia la respuesta si los datos se seudonimizan antes de la prueba?",
+   "Si la IA solo ordena a los postulantes y un funcionario elige a quién entrevistar, ¿hay una decisión basada en tratamiento automatizado en el sentido del art. 8 bis? ¿Qué tendría que demostrar el servicio para sostener que la intervención humana es real?"
+  ]
+ }
+}

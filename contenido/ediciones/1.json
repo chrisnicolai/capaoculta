@@ -1,0 +1,106 @@
+{
+ "numero": 1,
+ "fecha": "2026-12-23",
+ "esencial": "El Comité Europeo de Protección de Datos resolvió que la protección reforzada que el RGPD da a los datos penales solo cubre información sobre procesos penales, no las sospechas de una empresa; es un criterio útil para leer el art. 25 de la Ley N° 19.628 reformada, que es más amplio. CLAPES UC evaluó la indicación sustitutiva del Gobierno al proyecto de ley de IA: la considera una buena regla general, pero sin instituciones que protejan a las personas, y propone ocho mínimos. Y un paper de la Universidad de Tübingen concluye que el estándar de explicación que fijó el Tribunal de Justicia de la UE para decisiones automatizadas solo se cumple con seguridad usando modelos simples.",
+ "piezas": [
+  {
+   "seccion": "ia",
+   "titulo": "Hacia una regulación efectiva de la inteligencia artificial en Chile (actualización a diciembre de 2026)",
+   "enlace": "https://assets.clapesuc.cl/Regulacion_IA_Chile_CLAPESUC_dic2026_6b009d3e47.pdf",
+   "ficha": "CLAPES UC · diciembre de 2026 · Informe de política pública que actualiza el estudio de octubre de K. Moore y S. Mancini",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "El informe evalúa la indicación sustitutiva del Ejecutivo (Oficio N° 779-374, del 4 de diciembre), que cambia el modelo preventivo por niveles de riesgo por uno de fomento y control posterior. Le reconoce méritos: corrige la incoherencia del texto de la Cámara, que fijaba multas sin un órgano que las aplicara, da certeza a la investigación y al desarrollo de código abierto, e incluye un título sobre el uso de IA por el Estado. Su reparo central es que la protección de las personas queda sin respaldo: los deberes del proveedor del art. 9 no tienen fiscalizador, y el art. 19 limita lo que los reguladores sectoriales podrán exigir en el futuro."
+    ],
+    [
+     "Qué propone.",
+     "Ocho mínimos para la discusión en particular: una autoridad con un procedimiento para los daños que ningún regulador sectorial cubra; registro y trazabilidad proporcionales para los sistemas que afecten derechos; salvaguardas para las decisiones del Estado sobre beneficios o sanciones; un catálogo acotado de usos prohibidos o con evaluación previa; reporte de incidentes graves coordinado con la Ley N° 21.663; competencias en riesgos de IA para los directorios; reglas mínimas para el Plan de Acción, y una cláusula que aclare que la libertad para innovar no afecta el derecho de autor."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "Es una lista de control concreta para el debate en particular. El punto más sensible es el uso de IA por el Estado: según el informe, el título respectivo no da a los afectados derechos de aviso, explicación ni revisión humana, y las salvaguardas de la Ley N° 21.719 recién regirán el 15 de octubre de 2027."
+    ],
+    [
+     "Lo que no se ve.",
+     "El informe evalúa una indicación que no tuvo a la vista en su versión oficial, y lo advierte en la página 2: al 14 de diciembre no figuraba en la tramitación, así que trabaja con minutas del Ministerio, declaraciones de la ministra y análisis de terceros, que discrepan en puntos como la exclusión de defensa o el número de artículos transitorios. También hay un matiz que el resumen pierde: reconoce que la indicación no es puramente de control posterior, porque el art. 9 sí impone deberes al proveedor. Lo que falta es quién los haga cumplir."
+    ],
+    [
+     "Lo que falta.",
+     "No cuantifica costos ni beneficios, no desarrolla el régimen de sanciones y no indica su financiamiento."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se revisó el informe completo. La actualización no indica autores en su portada. Los artículos de la indicación deben confirmarse en el texto oficial antes de citarlos."
+    ]
+   ]
+  },
+  {
+   "seccion": "dp",
+   "titulo": "Opinion 38/2026 on the processing of personal data under Article 10 GDPR",
+   "enlace": "https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-382026-on-the-processing-of-personal-data-under_en",
+   "ficha": "Comité Europeo de Protección de Datos (EDPB) · adoptado el 15 de diciembre de 2026 y anunciado el 16 · Dictamen del art. 64.2 del RGPD · En inglés",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "A pedido de la autoridad sueca (IMY), el Comité respondió si la protección reforzada del art. 10 del RGPD, para datos sobre condenas e infracciones penales, alcanza a meras sospechas cuando no hay proceso penal. Respondió que no: el art. 10 solo cubre información sobre procesos penales, como las pruebas reunidas en ellos o una sentencia, porque calificar una conducta como delito corresponde a las autoridades competentes y no a quien trata los datos. Aun así, advierte que las acusaciones y sospechas son de alto riesgo, por el estigma que generan."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "El art. 25 de la Ley N° 19.628, en el texto que le dio la Ley N° 21.719, regula los datos relativos a infracciones penales, civiles, administrativas y disciplinarias, y dispone que solo pueden tratarlos los organismos públicos para cumplir sus funciones legales. Es una categoría más amplia que la europea. La misma pregunta llegará aquí: una investigación interna, una denuncia de un cliente o un registro de personas vetadas, ¿son datos relativos a la comisión de infracciones? El criterio europeo, que ata la categoría a un procedimiento ante la autoridad, es un argumento disponible para la Agencia cuando la interprete."
+    ],
+    [
+     "Lo que no se ve.",
+     "Que la sospecha quede fuera del art. 10 no deja libre a la empresa. El Comité pide tratar esos datos con especial cuidado: siguen rigiendo los principios generales, la ponderación del interés legítimo debe tomar muy en cuenta el daño que causa una acusación y puede exigirse una evaluación de impacto. El caso de origen es concreto: un comercio extrae la grabación de alguien que sale sin pagar, para denunciarlo. Y hay un punto en que todo cambia: cuando la autoridad empieza a reunir información, ya hay procedimiento y el art. 10 se aplica."
+    ],
+    [
+     "Lo que falta.",
+     "El dictamen no define qué es un delito, no analiza la base de licitud y deja sin responder la segunda pregunta de la autoridad sueca. Uno de sus ejemplos queda a medio camino: la cadena hotelera con una lista de clientes vetados está fuera del art. 10, pero igual debe demostrar que su lista es lícita."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se revisó el <a href=\"https://www.edpb.europa.eu/system/files/2026-12/edpb_opinion_202638_scopeofarticle10gdpr_en_.pdf\">texto completo del dictamen</a>."
+    ]
+   ]
+  },
+  {
+   "seccion": "dp",
+   "titulo": "When EU courts ask for explanations, is XAI fit for purpose?",
+   "enlace": "https://arxiv.org/abs/2612.04020",
+   "ficha": "Mara Seyfert, Vongai Mitchell Makuwaza y otros seis autores (Universidad de Tübingen e Instituto CZS de IA y Derecho; Universidad de Magdeburgo) · arXiv, 3 de diciembre de 2026 · Paper: preprint, sin revisión por pares indicada · En inglés",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "En Dun & Bradstreet Austria (C-203/22, 27 de febrero de 2025), el Tribunal de Justicia de la UE resolvió que el derecho de acceso del art. 15.1.h) del RGPD incluye una verdadera explicación de cómo se llegó a una decisión automatizada. Los autores extraen de ese fallo cuatro exigencias y prueban métodos de explicación local: cumplen con modelos simples, pero con modelos complejos pueden no reflejar fielmente lo que hizo el modelo o ser ininteligibles. Concluyen que el estándar solo se cumple con seguridad con modelos simples."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "La Ley N° 21.719 adopta una fórmula muy cercana: el art. 5, letra f), da acceso a información significativa sobre la lógica aplicada, y el art. 8 bis exige asegurar el derecho a obtener una explicación, a la intervención humana, a expresar el propio punto de vista y a pedir la revisión. Quien decida con modelos complejos sobre crédito, selección de personal o beneficios debe diseñar desde ya cómo explicará esas decisiones."
+    ],
+    [
+     "Lo que no se ve.",
+     "El hallazgo más inquietante está en el apéndice. Para una misma mujer, uno de los métodos entregó cuatro explicaciones válidas y solo una mencionaba el sexo, aunque al cambiar ese dato la probabilidad que calculaba el modelo pasaba de 0,44 a 0,72. Quien decide podría elegir la explicación que no lo revela."
+    ],
+    [
+     "Lo que falta.",
+     "Las cuatro exigencias son una construcción de los autores, porque el Tribunal no las enumera así. Los experimentos usan un solo conjunto de datos públicos y no incluyen modelos de lenguaje. Que solo los modelos simples cumplen es una tesis jurídica, no un resultado experimental."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se revisó el paper completo, incluido el apéndice con los experimentos."
+    ],
+    [
+     "PDF de acceso abierto:",
+     "<a href=\"https://arxiv.org/pdf/2612.04020\">arxiv.org/pdf/2612.04020</a>"
+    ]
+   ]
+  }
+ ],
+ "estudiar": {
+  "lectura": "Leer completo el paper de Seyfert, Makuwaza y otros. Con poco tiempo, conviene empezar por la sección que formula las cuatro exigencias a partir del fallo y seguir con las conclusiones.",
+  "preguntas": [
+   "Si un banco chileno rechaza un crédito con un modelo complejo y el cliente invoca el art. 8 bis, ¿basta con informarle qué variables pesaron más, o la explicación debe permitirle impugnar la decisión?",
+   "Una cadena de tiendas lleva un registro interno de personas sorprendidas hurtando, sin denuncia ni proceso. ¿Son datos relativos a la comisión de infracciones penales del art. 25, reservados a los organismos públicos, o datos comunes que requieren una base de licitud como el interés legítimo?"
+  ]
+ }
+}
