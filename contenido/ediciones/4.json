@@ -1,13 +1,13 @@
 {
  "numero": 4,
  "fecha": "2026-12-30",
- "esencial": "Semana corta por las fiestas, y las dos piezas vienen de la autoridad brasileña de protección de datos (ANPD). Su informe final del sandbox de IA muestra que, en las tres soluciones probadas, la documentación de cumplimiento no garantizó que las salvaguardas funcionaran: el filtro de anonimización de una herramienta médica dejó pasar el nombre de la madre del paciente en un 32% de las pruebas. Y su Agenda Regulatoria 2027-2028 fija el orden de trabajo: anonimización, sector público y sanciones primero; IA generativa y decisiones automatizadas, al final del bienio.",
+ "esencial": "El informe final del sandbox de IA de la autoridad brasileña de protección de datos (ANPD) muestra que, en las tres soluciones probadas, la documentación de cumplimiento no garantizó que las salvaguardas funcionaran: el filtro de anonimización de una herramienta médica dejó pasar el nombre de la madre del paciente en un 32% de las pruebas. Y su Agenda Regulatoria 2027-2028 fija el orden de trabajo: anonimización, sector público y sanciones primero; IA generativa y decisiones automatizadas, al final del bienio.",
  "piezas": [
   {
    "seccion": "ia",
-   "titulo": "Consolidação e análise de resultados do Sandbox Regulatório de IA e Proteção de Dados",
+   "titulo": "Brasil: la ANPD publica los resultados de su primer sandbox de IA y protección de datos",
    "enlace": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-relatorio-de-consolidacao-dos-resultados-do-sandbox-de-ia-e-protecao-de-dados",
-   "ficha": "Agencia Nacional de Protección de Datos de Brasil (ANPD), Superintendencia de Innovación Tecnológica, con apoyo técnico del CIAAM/USP · publicado el 23 de diciembre de 2026 · Informe de un espacio controlado de pruebas (sandbox) · En portugués",
+   "ficha": "«Consolidação e análise de resultados do Sandbox Regulatório de IA e Proteção de Dados» · Agencia Nacional de Protección de Datos de Brasil (ANPD), Superintendencia de Innovación Tecnológica, con apoyo técnico del CIAAM/USP · publicado el 23 de diciembre de 2026 · Informe de un espacio controlado de pruebas (sandbox) · En portugués",
    "parrafos": [
     [
      "Qué dice.",
