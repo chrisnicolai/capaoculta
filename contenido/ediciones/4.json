@@ -1,0 +1,78 @@
+{
+ "numero": 4,
+ "fecha": "2026-12-30",
+ "esencial": "Semana corta por las fiestas, y las dos piezas vienen de la autoridad brasileña de protección de datos (ANPD). Su informe final del sandbox de IA muestra que, en las tres soluciones probadas, la documentación de cumplimiento no garantizó que las salvaguardas funcionaran: el filtro de anonimización de una herramienta médica dejó pasar el nombre de la madre del paciente en un 32% de las pruebas. Y su Agenda Regulatoria 2027-2028 fija el orden de trabajo: anonimización, sector público y sanciones primero; IA generativa y decisiones automatizadas, al final del bienio.",
+ "piezas": [
+  {
+   "seccion": "ia",
+   "titulo": "Consolidação e análise de resultados do Sandbox Regulatório de IA e Proteção de Dados",
+   "enlace": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-relatorio-de-consolidacao-dos-resultados-do-sandbox-de-ia-e-protecao-de-dados",
+   "ficha": "Agencia Nacional de Protección de Datos de Brasil (ANPD), Superintendencia de Innovación Tecnológica, con apoyo técnico del CIAAM/USP · publicado el 23 de diciembre de 2026 · Informe de un espacio controlado de pruebas (sandbox) · En portugués",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "La ANPD cerró su primer sandbox regulatorio, abierto por el Edital N° 2/2025 para un máximo de tres participantes y 20 meses, y publicó un informe que consolida los resultados desde la mirada del regulador. Se probaron tres soluciones: GuardionAI, que controla riesgos de la IA generativa y de agentes en el sector financiero; Trajetto, que recomienda rutas a peatones en estaciones y terminales, y STAiDOC, que apoya el diagnóstico médico y exige que el profesional valide o rechace cada recomendación. La conclusión transversal es que la documentación de gobernanza no aseguró que las salvaguardas funcionaran en la práctica y que eliminar los identificadores directos no basta contra la reidentificación. El informe recomienda evaluar con evidencia que distinga entre medidas planificadas, implementadas y comprobadas, y aclara que sus recomendaciones no exigen, por sí solas, dictar nuevas normas."
+    ],
+    [
+     "PDF de acceso abierto:",
+     "<a href=\"https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-edicao1/consolidacao-analise-resultados-sandbox-web.pdf/@@display-file/file\">informe de consolidación (gov.br)</a>"
+    ],
+    [
+     "Lo que no se ve.",
+     "El hallazgo más concreto está en las pruebas adversariales de STAiDOC: de 28 conversaciones, 16 expusieron datos personales y en 12 el dato apareció en la respuesta; en 9 de esas 12 fue el nombre de la madre del paciente, que el filtro basado en expresiones regulares (REGEX) dejó pasar en un 32% de las pruebas. Por eso el informe dejó de tratar ese flujo como anonimizado y lo reclasificó como datos de salud sensibles con identificadores suprimidos; las mismas pruebas encontraron referencias bibliográficas inexistentes, aunque el informe no dice cuántas. También constata que esos datos se enviaban a un modelo en Estados Unidos y a servidores en Singapur sin cambios formales en los contratos, porque los proveedores globales rechazaron o no lograron renegociarlos. En cuanto a la explicación, el riesgo con la puntuación más alta en GuardionAI fue la insuficiencia de las explicaciones del art. 20 de la LGPD, y el informe advierte que las justificaciones que redacta un modelo de lenguaje pueden no ser una explicación fiel del tratamiento; tampoco consideró que la confirmación del médico en STAiDOC fuera, por sí sola, una supervisión humana efectiva."
+    ],
+    [
+     "Lo que falta.",
+     "El informe deja abiertos el alcance de las decisiones «tomadas únicamente» con base en tratamiento automatizado y el contenido mínimo de la explicación, y plantea sin responderla la pregunta de cómo explicar sin vulnerar el secreto comercial cuando el modelo es de un tercero. Reconoce que no existe una regla de transición para después del sandbox, lo que a su juicio genera incertidumbre jurídica, y que con tres casos no puede establecer causalidad ni generalizar. La selección fue solo documental: una de las empresas elegidas perdió todos los archivos de su proyecto, que tenía externalizado, y fue reemplazada desde la lista de reserva."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se leyó el informe completo, unas 105 páginas hasta los anexos, mediante una herramienta que extrae y resume el texto por tramos: las cifras citadas provienen del informe, pero no de una lectura literal página por página. No se revisó el informe técnico final del CIAAM/USP, que es un documento distinto."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "El sandbox puso a prueba las mismas garantías que recoge la Ley N° 19.628, en el texto que le dio la Ley N° 21.719. Su art. 8 bis reconoce, frente a las decisiones automatizadas, el derecho a obtener una explicación, a la intervención humana y a expresar el propio punto de vista; el informe muestra que una justificación redactada por el propio modelo o un clic de confirmación pueden no satisfacer esas exigencias. Y el art. 2, letra k), define la anonimización como un procedimiento irreversible tras el cual el dato deja de ser personal: un filtro que deja pasar un identificador en un tercio de las pruebas no cumple esa definición, de modo que el responsable sigue tratando datos personales y, si son de salud, datos sensibles. El informe complementa el del Supervisor Europeo de Protección de Datos sobre su sandbox de IA (edición N° 2), que llegó a una conclusión práctica similar: la supervisión humana se diseña y se prueba, no se presume."
+    ]
+   ]
+  },
+  {
+   "seccion": "dp",
+   "titulo": "Brasil: la ANPD aprueba su Agenda Regulatoria 2027-2028",
+   "enlace": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028",
+   "ficha": "ANPD · Resolución CD/ANPD N° 37, de 21 de diciembre de 2026, publicada en el Diario Oficial de la Unión el 22 · Norma (agenda regulatoria) · En portugués",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "La resolución aprueba 21 acciones regulatorias en dos ejes: niños, adolescentes y entorno digital seguro (11) y privacidad y protección de datos (10). Para cada acción fija tres hitos: el informe de análisis de impacto regulatorio, la consulta a la sociedad y el envío del borrador al Consejo Director. En materia de IA incluye parámetros para usar el interés legítimo como base para entrenar y operar IA generativa, estándares de diseño seguro que alcanzan a los chatbots y «compañeros de IA» que interactúan con menores, salvaguardas contra el contenido íntimo creado o alterado con IA y la revisión de decisiones automatizadas del art. 20 de la LGPD. Según la ANPD, es su primera agenda que integra la LGPD, el ECA Digital y los Decretos N° 12.975 y 12.976, de 2026, que actualizan el reglamento del Marco Civil de Internet."
+    ],
+    [
+     "Lo que no se ve.",
+     "El calendario del anexo dice más que la lista. Las acciones que llegarán primero al Consejo Director, en el primer semestre de 2027, son la actualización de los reglamentos de fiscalización y de dosimetría de sanciones, el tratamiento de datos por el poder público y la anonimización y seudonimización. La IA generativa recién tendría borrador en el segundo semestre de 2028, y la revisión de decisiones automatizadas ni siquiera llega a esa etapa en el bienio: solo tiene previstos el informe de impacto (primer semestre de 2028) y la consulta (segundo semestre). Lo mismo ocurre con el contenido íntimo generado con IA, la supervisión parental y el acceso de investigadores a datos de plataformas, que en 2028 solo alcanzan el informe de impacto."
+    ],
+    [
+     "Lo que falta.",
+     "La resolución no dice qué pasa con las acciones pendientes de la agenda 2025-2026 ni cómo se revisará esta agenda durante el bienio. Tampoco anticipa el contenido de las futuras normas: el anexo describe objetivos y desafíos regulatorios, no soluciones."
+    ],
+    [
+     "Estado.",
+     "La resolución rige desde el 22 de diciembre de 2026 y sus primeros hitos están previstos para el primer semestre de 2027. Por separado, la ANPD evaluará hasta 2030 su reglamento de transferencias internacionales, incluidos los resultados de la decisión de adecuación de la Unión Europea, y su guía de mecanismos de verificación de edad."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se leyó la nota oficial de la ANPD, que no indica el número de la resolución, y el texto de la resolución con su anexo según lo reproduce el portal <a href=\"https://atlaspublico.com.br/regulacao/dou/resolucao-cd-anpd-n-37-de-21-de-dezembro-de-2026-1059801\">Atlas Público</a>, no directamente en el Diario Oficial de la Unión. Ambas fuentes coinciden en las 21 acciones y los dos ejes; el calendario por semestre proviene solo de la segunda."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "El art. 30 bis de la Ley N° 19.628 reformada encarga a la Agencia de Protección de Datos Personales dictar instrucciones y normas generales y obligatorias, previa consulta pública en su sitio web (letra a), e interpretar administrativamente la ley (letra b). Cuando se instale, antes de la vigencia fijada para el 15 de octubre de 2027, tendrá que decidir por dónde empezar, y varias acciones de la ANPD tienen equivalente directo en la ley chilena: la anonimización (art. 2, letra k), el tratamiento por órganos públicos (art. 20) y las decisiones automatizadas (art. 8 bis). El orden elegido en Brasil, que deja las decisiones automatizadas para el final del bienio, es un dato comparado para esa discusión. En las fuentes revisadas para esta edición no consta que la Sala del Senado haya votado la nómina del primer Consejo Directivo, que las comisiones unidas aprobaron el 16 de diciembre."
+    ]
+   ]
+  }
+ ],
+ "estudiar": {
+  "lectura": "Leer completo el informe del sandbox de la ANPD, que es de acceso abierto. Con poco tiempo, conviene empezar por el capítulo de hallazgos transversales (pp. 55 a 66) y el cuadro final de conclusiones (Quadro 10, p. 78).",
+  "preguntas": [
+   "Un hospital chileno usa una herramienta de apoyo clínico en la que el médico debe pulsar «validar» antes de que cada recomendación se aplique. ¿Hay una decisión basada en el tratamiento automatizado en el sentido del art. 8 bis? ¿Qué tendría que demostrar el hospital para sostener que la intervención humana es real?",
+   "Un filtro elimina RUT y nombres del paciente, pero deja pasar el nombre de la madre en un tercio de los casos. ¿Están anonimizados esos datos según el art. 2, letra k)? ¿Qué consecuencias tiene la respuesta para la base de licitud de un tratamiento de datos de salud y para su envío a un proveedor de modelos en el extranjero?"
+  ]
+ }
+}
