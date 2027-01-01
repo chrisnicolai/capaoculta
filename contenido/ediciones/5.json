@@ -1,0 +1,110 @@
+{
+ "numero": 5,
+ "fecha": "2027-01-01",
+ "esencial": "La Corte Suprema dictó el Acta N° 366-2026, un auto acordado que fija la política de inteligencia artificial del Poder Judicial: prohíbe que un sistema decida causas, valore prueba, perfile a partes o abogados o infiera emociones y veracidad, y exige autorización expresa para cada uso. Un preprint con más de 23.000 votos de jueces federales de Estados Unidos muestra lo que la IA puede leer desde el otro lado del mesón: la hostilidad de los jueces en los alegatos anticipó el 80% de los resultados. Y en Italia quedó firme la multa de 25 millones de euros a Meta por su recordatorio electoral de 2022, después de que la empresa desistiera de su reclamación judicial.",
+ "piezas": [
+  {
+   "seccion": "ia",
+   "titulo": "Chile: la Corte Suprema dicta el auto acordado que regula el uso de IA en el Poder Judicial",
+   "enlace": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/151424",
+   "ficha": "Corte Suprema de Chile · Acta N° 366-2026 (AD 1260-2026), de 11 de diciembre de 2026, difundida el 30 de diciembre · Norma (auto acordado)",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "El Acta fija la política y las reglas para diseñar, evaluar y usar sistemas de IA en el Poder Judicial, tanto en los sistemas de tramitación como en las funciones jurisdiccionales, cualquiera sea el dispositivo, la cuenta o la modalidad de trabajo. Solo se permiten los sistemas y usos que autorice expresamente la Comisión de Tramitación Electrónica (Comisión LTE); tener una licencia o cuenta, corporativa o personal, no basta, y la información no pública no puede ingresarse a sistemas no autorizados para ella. El art. 9 declara que la jurisdicción es personal e indelegable, y el art. 10 prohíbe seis usos: decidir en forma autónoma, perfilar a partes, testigos o abogados, reemplazar peritajes, generar o alterar prueba, evaluar el desempeño individual de funcionarios y decidir a partir de inferencias sobre emociones o veracidad sacadas de texto, rostro, voz o gestos. Crea además un Comité de Inteligencia Artificial con funciones asesoras."
+    ],
+    [
+     "PDF de acceso abierto:",
+     "<a href=\"https://www.pjud.cl/prensa-y-comunicaciones/getRulingNew/81317\">texto del Acta N° 366-2026 en el sitio del Poder Judicial</a>"
+    ],
+    [
+     "Lo que no se ve.",
+     "Varias reglas del interior cambian la lectura de los titulares. El art. 2 deja fuera de la definición de IA las herramientas que no infieren contenido, como plantillas, macros, bots de automatización o búsquedas por palabra clave, pero exige igualmente que quien firma revise la resolución hecha con ellas, y permite autorizar en forma general usos de bajo riesgo como el corrector ortográfico, el OCR o el dictado. La prohibición de evaluar a los funcionarios (art. 10, letra e) tiene dos salvedades: se pueden usar datos agregados o anonimizados para la gestión institucional, y los registros de uso pueden analizarse con fines de ciberseguridad conforme a la Ley N° 21.663, con datos seudonimizados y sin que la reidentificación baste por sí sola para una decisión individual. Entre los riesgos que enumera el art. 6 figuran las instrucciones maliciosas ocultas en documentos, un punto sensible para tribunales que procesan escritos de terceros; y el art. 8 advierte que borrar los nombres no basta si la persona es identificable por el contexto o la voz, por lo que cada autorización debe indicar la técnica de anonimización y cómo se comprobó que funciona."
+    ],
+    [
+     "Lo que falta.",
+     "Ningún artículo obliga a informar a las partes cuando se usó IA: el art. 5, letra d), pide identificar su intervención solo «cuando corresponda», y las orientaciones éticas de los considerandos sugieren dejar constancia interna de su función. Tampoco regula los escritos que los abogados redactan con IA: el art. 15, letra j), solo encarga al Comité estudiar el tema, y en ese Comité no hay representantes de litigantes ni de colegios profesionales. No se definen «alto riesgo» ni «información no pública»; la tabla de clasificación de riesgos queda para después."
+    ],
+    [
+     "Estado.",
+     "Según el art. 23, rige desde su publicación. Los transitorios dan 30 días para designar al Comité y para informar las herramientas ya en uso o en piloto, que pueden seguir operando hasta que la Comisión LTE resuelva, dentro de 180 días, y 90 días para aprobar la tabla de riesgos y publicar el catálogo de sistemas autorizados (art. 22)."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se leyó el texto completo del Acta, 23 artículos y tres transitorios hasta la nota de firma, en la copia que publicó el sitio EnEstrado, mediante una herramienta que extrae y resume el texto; el archivo del sitio del Poder Judicial no pudo procesarse. La nota oficial y la prensa coinciden en los seis usos prohibidos; una reseña de DOE nombra solo nueve de los trece principios del art. 5."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "La Ley N° 19.628, en el texto que le dio la Ley N° 21.719, ya prevé este tipo de instrumento: su art. 54 declara lícito el tratamiento de datos que hace el Poder Judicial en el cumplimiento de sus funciones y encarga a sus autoridades superiores dictar las políticas, normas e instrucciones para cumplir los principios y obligaciones de la ley. El Acta se adelanta a la vigencia de esa ley, fijada para el 15 de octubre de 2027, aunque solo la menciona en sus considerandos. Su estándar de anonimización es coherente con el art. 2, letra k), que exige un procedimiento irreversible, y su prohibición de decisiones autónomas va más lejos que el art. 8 bis, que admite decisiones automatizadas en ciertos casos (contrato, consentimiento o ley) con garantías de explicación e intervención humana. Para quienes litigan, el efecto práctico inmediato es saber qué herramientas usará cada tribunal: el catálogo público del art. 22 debería existir dentro de 90 días."
+    ]
+   ]
+  },
+  {
+   "seccion": "ia",
+   "titulo": "Estados Unidos: un estudio con más de 23.000 votos de jueces federales predice fallos a partir de lo que dicen en los alegatos",
+   "enlace": "https://arxiv.org/abs/2612.17521",
+   "ficha": "«Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models» · Surya Saka (JudicialMind) · arXiv, 10 de diciembre de 2026 · Paper: preprint sin revisión por pares, 40 páginas · En inglés",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "El estudio analiza 8.581 apelaciones alegadas en siete cortes federales de apelaciones (23.347 votos de jueces, entre 2007 y 2026) y 303 causas de la Corte Suprema. Transcribe los audios, atribuye cada intervención a un juez, mide el tono y el volumen de la voz respecto de la voz habitual de ese juez, y usa un modelo de lenguaje para clasificar si cada intervención es hostil, neutra o favorable al abogado que está alegando; un segundo modelo de otro proveedor revisó esas etiquetas y coincidió en el 89% de los casos. Una desviación estándar más de hostilidad hacia un lado reduce en 39% las probabilidades de votar por ese lado, con el mismo signo en los 25 jueces estudiados en detalle. En 279 apelaciones resueltas después de la fecha de corte del entrenamiento del modelo, la lectura de la transcripción acertó el 80% de los resultados, frente al 65% que se obtiene prediciendo siempre que se confirma el fallo; agregar la voz no mejoró la predicción."
+    ],
+    [
+     "PDF de acceso abierto:",
+     "<a href=\"https://arxiv.org/pdf/2612.17521\">arXiv 2612.17521</a>"
+    ],
+    [
+     "Lo que no se ve.",
+     "La cifra del 80% esconde una señal desigual. La diferencia de hostilidad predice bien el voto en el tercio de casos donde es más marcada (AUC de 0,73), pero casi nada en el tercio donde es menor (0,56); los modelos rinden especialmente mal en apelaciones de inmigración, y aun en el décimo de votos con más hostilidad hacia el apelante, el 18% terminó a favor de este. El paper también muestra por qué medir aciertos sobre causas ya falladas engaña: en apelaciones anteriores a la fecha de corte, el modelo reconoció el 11% de los nombres de las causas y obtuvo un AUC de 0,62 solo con ese nombre, que bajó a 0,52 en las posteriores. En la sección de ética, el autor cita la prohibición penal francesa de analizar o predecir las prácticas de jueces identificados (art. 33 de la ley de reforma de la justicia de 2019), por lo que identifica a los jueces solo con etiquetas aleatorias, no construyó huellas de voz y advierte que sus predicciones no deberían usarse sin revisión humana para decidir si financiar o transigir una apelación."
+    ],
+    [
+     "Lo que falta.",
+     "Los resultados son asociaciones: el propio autor aclara que nada demuestra que un alegato con menos hostilidad del tribunal se habría ganado. La atribución de cada intervención a un juez solo se validó contra etiquetas humanas en la Corte Suprema, y el 80% de las 279 apelaciones de la prueba se alegó antes de la fecha de corte del modelo, de modo que no puede descartarse que el modelo conociera los argumentos. La afiliación indicada es JudicialMind y, en las secciones revisadas, no hay declaración de financiamiento ni de conflictos de interés."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se leyó en la versión HTML de arXiv el resumen, la introducción, la descripción de los datos y las secciones de implicancias, ética y derecho, y limitaciones; no se revisaron en detalle las secciones intermedias de resultados ni los apéndices."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "El Acta N° 366-2026 regula lo que hace el Poder Judicial, no lo que hacen los litigantes: prohíbe perfilar a partes, testigos o abogados, pero el análisis de los jueces por terceros queda fuera, y el uso de IA por litigantes solo se encarga al estudio del Comité (art. 15, letra j). El marco aplicable sería el de la Ley N° 19.628 reformada. Su art. 2, letra w), define la elaboración de perfiles como el tratamiento automatizado para evaluar o predecir, entre otros aspectos, el rendimiento profesional o el comportamiento de una persona, y la letra i) somete a la ley los datos tomados de fuentes de acceso público; el art. 8, letra c), permite oponerse a ese tratamiento cuando no hay otro fundamento legal. Y si la voz se usara para identificar a una persona, el art. 16 ter la trata como dato biométrico, que en general requiere consentimiento expreso."
+    ]
+   ]
+  },
+  {
+   "seccion": "dp",
+   "titulo": "Italia: queda firme la multa de 25 millones de euros a Meta por su recordatorio electoral en Facebook e Instagram",
+   "enlace": "https://www.gpdp.it/home/docweb/-/docweb-display/docweb/10343332",
+   "ficha": "Garante per la protezione dei dati personali · comunicado de 30 de diciembre de 2026 sobre la resolución n. 609, de 20 de junio de 2024 · Decisión sancionatoria, ahora firme · En italiano",
+   "parrafos": [
+    [
+     "Qué dice.",
+     "Meta desistió de su reclamación ante el Tribunal de Roma, que declaró extinguido el proceso, y quedó firme la multa de 25 millones de euros que el Garante impuso a Meta Platforms Ireland. El caso nació de la función «Election Day Information», que entre el 20 y el 25 de septiembre de 2022, antes de las elecciones generales italianas, mostró a los usuarios adultos de Facebook recordatorios con un enlace al sitio del Ministerio del Interior, y a los de Instagram, stickers con el mismo enlace; Meta registró edad, sexo, ubicación, dispositivo e interacciones. El Garante concluyó que no había una base de licitud válida (Meta invocó la ejecución del contrato), que se infringieron los principios de licitud, lealtad y limitación de la finalidad, y que Meta faltó al deber de cooperar al entregar información incompleta, genérica y engañosa. Además de la multa, prohibió seguir tratando los datos italianos recogidos con esa función y exigió avisar al menos 30 días antes de repetirla en otra elección."
+    ],
+    [
+     "Lo que no se ve.",
+     "La resolución es más acotada de lo que sugiere el titular. El Garante descartó el cargo de tratamiento de categorías especiales de datos (art. 9 del RGPD): consideró que el riesgo no era lo bastante alto para exigir esas garantías, de modo que no trató el clic en un recordatorio electoral como revelador de opiniones políticas; también descartó la cesión a terceros, porque Meta no compartió los datos. La competencia quedó dividida: la autoridad irlandesa, que es la principal para Meta, aceptó que el Garante resolviera solo los aspectos de impacto exclusivamente local, invocando el considerando 131 del RGPD y el derecho electoral italiano, y los cargos de transparencia, minimización y conservación se le remitieron a ella, aunque el Garante dejó constancia de que no comparte su lectura del art. 56. Sobre la conservación, Meta cambió su versión durante el procedimiento, de «hasta que no sean necesarios» a una agregación en 90 días con posible entrega a investigadores y socios gubernamentales, y el Garante concluyó que esa agregación no equivalía a anonimizar. El tope legal de la multa, calculado sobre la facturación mundial, era de unos 4.996 millones de euros; Meta pudo cerrar el asunto pagando la mitad en 30 días, pero prefirió reclamar."
+    ],
+    [
+     "Lo que falta.",
+     "El comunicado no explica por qué Meta desistió ni si ya pagó; solo indica que el Estado italiano cobrará la multa. Tampoco informa si la autoridad irlandesa resolvió los cargos que se le remitieron. La propia resolución da dos cifras distintas de usuarios de Facebook que interactuaron con la función: unos 6,69 millones en un pasaje y 6.639.300 en otro."
+    ],
+    [
+     "Alcance de la lectura.",
+     "Se leyó el comunicado del Garante y el texto completo de la resolución n. 609/2024 en su sitio, en dos tramos y mediante una herramienta que extrae y resume el texto; no se revisó la resolución del Tribunal de Roma. Las fuentes difieren en un punto: el comunicado dice que la autoridad irlandesa confirmó la competencia del Garante, mientras la resolución muestra que esa confirmación alcanzó solo a los aspectos de impacto local. Enlace al <a href=\"https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/10112606\">texto de la resolución n. 609/2024 (gpdp.it)</a>."
+    ],
+    [
+     "Por qué importa en Chile.",
+     "La Ley N° 19.628, en el texto que le dio la Ley N° 21.719, alcanzaría un caso así: su art. 1 bis, letra c), se aplica a responsables no establecidos en Chile cuyo tratamiento se dirige a ofrecer servicios a titulares en Chile o a monitorear su comportamiento. El art. 13, letra c), admite el contrato como base de licitud solo cuando el tratamiento es necesario para celebrarlo o ejecutarlo, que es el mismo examen con que el Garante rechazó el argumento de Meta, y el art. 3, letra b), limita el uso de los datos a los fines informados al recogerlos. La pregunta que el Garante dejó de lado también se plantearía aquí: el art. 2, letra g), califica como sensibles los datos que revelan la afiliación política o las convicciones ideológicas, y el art. 16 exige, como regla general, consentimiento expreso para tratarlos. Mientras tanto, la Agencia de Protección de Datos Personales sigue sin Consejo Directivo: el artículo cuarto transitorio de la Ley N° 21.719, modificado por la Ley N° 21.855, exige proponer la primera designación a más tardar nueve meses antes de la vigencia, es decir, el 15 de enero de 2027, y en las fuentes revisadas no consta que la Sala del Senado haya votado la nómina que aprobaron las comisiones unidas el 16 de diciembre."
+    ]
+   ]
+  }
+ ],
+ "estudiar": {
+  "lectura": "Leer completo el Acta N° 366-2026 de la Corte Suprema. Con poco tiempo, conviene empezar por el art. 2 (qué es y qué no es IA), los arts. 8 a 11 (datos, jurisdicción, usos prohibidos y revisión humana) y los tres artículos transitorios, que fijan los plazos de este primer trimestre.",
+  "preguntas": [
+   "Un tribunal usa una herramienta autorizada para resumir un expediente, y el juez incorpora partes de ese resumen en la sentencia. ¿Basta la revisión humana del art. 11 del Acta para sostener que la fundamentación sigue siendo personal, como exige el art. 9? ¿Debería constar en la resolución, y quién podría exigirlo?",
+   "Un estudio jurídico chileno desarrolla un sistema que, a partir de grabaciones de alegatos, estima cómo votará cada ministro de una sala. ¿Es elaboración de perfiles según el art. 2, letra w), de la Ley N° 19.628 reformada? ¿Qué base de licitud podría invocar y qué derechos tendrían los ministros como titulares de datos?"
+  ]
+ }
+}
